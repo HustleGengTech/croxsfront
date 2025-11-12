@@ -39,8 +39,8 @@ const CategoryMenu = () => {
     <div
       className="
         flex items-center justify-between
-        bg-black sm:bg-black
-        px-3 py-1
+        bg-black sm:bg-black 
+        px-3 py-1 right-[50%]
         w-full max-w-[100px] sm:max-w-[200px]
         rounded-2xl
         hover:border border-yellow-500
@@ -57,9 +57,9 @@ const CategoryMenu = () => {
         className="
           absolute 
           top-0 
-          left-[30%] sm:left-full   /* ✅ closer to main category on mobile */
+          left-[70%] sm:left-[100%]   /* ✅ closer to main category on mobile */
           bg-black/90 text-white 
-          min-w-[150px] sm:min-w-[200px]
+          min-w-[150px] sm:min-w-[200px] 
           rounded-lg shadow-lg
           p-2 sm:p-3
           z-10

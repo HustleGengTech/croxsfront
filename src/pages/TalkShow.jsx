@@ -17,7 +17,7 @@ const TalkShow = () => {
   useEffect(() => {
     const fetchVideos = async () => {
       try {
-        const baseUrl = `http${import.meta.env.VITE_BASE_URL}videos/talkshow/`;
+        const baseUrl = `${import.meta.env.VITE_BASE_URL}videos/talkshow/`;
         const url = selectedMode ? `${baseUrl}?gamemode=${selectedMode}` : baseUrl;
         const res = await axios.get(url);
         setVideos(res.data);
@@ -30,7 +30,7 @@ const TalkShow = () => {
   }, [selectedMode]);
 
   return (
-    <section className="bg-linear-to-b from-gray-900 via-black to-gray-900 text-white py-10">
+    <section className="bg-gradient-to-b from-gray-900 via-black to-gray-900 text-white py-10">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* 💬 Header */}
         <h1 className="text-3xl font-extrabold mb-8 text-center text-amber-400 drop-shadow-lg">
