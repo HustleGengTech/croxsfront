@@ -5,10 +5,11 @@ import NewsSection from "../components/NewsSection ";
 
 const Home = () => {
   return (
-    <div className="w-full">
+    <div className="w-full max-w-full overflow-x-hidden">
       <HeroSection />
-      <RandomVideos />
       <NewsSection />
+      <RandomVideos />
+      
     </div>
   );
 };

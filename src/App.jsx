@@ -18,7 +18,7 @@ function App() {
 
   return (
     <>
-      <div className="container">
+      <div className="w-full max-w-full overflow-x-hidden">
         <main className="pt-20">
           <Navbar/>
           <Routes>

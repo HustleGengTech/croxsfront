@@ -38,7 +38,7 @@ const CategoryMenu = () => {
     {/* Category Button */}
     <div
       className="
-        flex items-center justify-between
+        flex justify-between
         bg-black sm:bg-black 
         px-3 py-1 right-[50%]
         w-full max-w-[100px] sm:max-w-[200px]

@@ -18,7 +18,7 @@ const HeroSection = () => {
   }, []);
 
   return (
-    <header className="relative w-full min-h-[90vh] flex flex-col md:flex-row items-center bg-black justify-between text-white overflow-hidden">
+    <header className="relative w-full min-h-[90vh] bg-black text-white overflow-hidden flex flex-col md:flex-row items-center justify-between">
       {/* ✅ Background media */}
       {hero?.media_type === "video" ? (
         <video
